@@ -598,3 +598,12 @@ failsafe_web:
 run_failsafe_web_server: failsafe_web
 	@cd build/px4_sitl_default_failsafe_web && \
 		python3 -m http.server
+
+env:
+	sudo python3 -m venv .venv
+
+run_px4_jmavsim:
+	./px4_build.sh px4_sitl jmavsim
+
+run_px4_gz_x500:
+	./px4_build.sh px4_sitl gz_x500
